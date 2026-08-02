@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To-Do List App | Nikita </title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header class="header">
+        <h1><i class="fas fa-list-check"></i> To-Do List</h1>
+
+        <button id="themeToggle">
+            <i class="fas fa-moon"></i>
+        </button>
+    </header>
+
+    <!-- Main Container -->
+    <div class="container">
+
+        <!-- Add Task -->
+        <div class="task-form">
+
+            <input
+                type="text"
+                id="taskInput"
+                placeholder="Enter Task">
+
+            <select id="category">
+                <option value="">Category</option>
+                <option>Personal</option>
+                <option>Study</option>
+                <option>Work</option>
+                <option>Shopping</option>
+            </select>
+
+            <select id="priority">
+                <option value="">Priority</option>
+                <option>High</option>
+                <option>Medium</option>
+                <option>Low</option>
+            </select>
+
+            <input
+                type="date"
+                id="dueDate">
+
+            <button id="addTask">
+                <i class="fas fa-plus"></i>
+                Add Task
+            </button>
+
+        </div>
+
+        <!-- Search -->
+
+        <div class="search-box">
+
+            <input
+                type="text"
+                id="search"
+                placeholder="Search Task...">
+
+        </div>
+
+        <!-- Filter Buttons -->
+
+        <div class="filters">
+
+            <button class="filter active" data-filter="all">
+                All
+            </button>
+
+            <button class="filter" data-filter="completed">
+                Completed
+            </button>
+
+            <button class="filter" data-filter="pending">
+                Pending
+            </button>
+
+        </div>
+
+        <!-- Statistics -->
+
+        <div class="stats">
+
+            <div class="card">
+                <h2 id="totalTasks">0</h2>
+                <p>Total</p>
+            </div>
+
+            <div class="card">
+                <h2 id="completedTasks">0</h2>
+                <p>Completed</p>
+            </div>
+
+            <div class="card">
+                <h2 id="pendingTasks">0</h2>
+                <p>Pending</p>
+            </div>
+
+        </div>
+
+        <!-- Task List -->
+
+        <div id="taskList" class="task-list">
+
+            <!-- Tasks will appear here -->
+
+        </div>
+
+    </div>
+
+    <script src="js/script.js"></script>
+    <footer>
+    <p>        Developed by Nikita Pawar © 2026</p>
+</footer>
+
+</body>
+
+</html>
